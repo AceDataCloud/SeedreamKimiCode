@@ -1,0 +1,12 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "seedream-by-ace",
+      "displayName": "Seedream by Ace Data Cloud",
+      "version": "0.1.0",
+      "description": "Generate or edit Seedream images, decompose layers, and retrieve the original task.",
+      "source": "https://github.com/AceDataCloud/SeedreamKimiCode/tree/feat/native-seedream-plugin-20261130"
+    }
+  ]
+}
